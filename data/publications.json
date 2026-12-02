@@ -2270,8 +2270,12 @@
           "ALT Text": "Short history video showcasing ten overlooked women in world history across ancient Mesopotamia, Roman Britain, science, computing, WWII espionage, civil rights, and the Apollo 11 space program."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-02T07:56:15.888Z"
     }
