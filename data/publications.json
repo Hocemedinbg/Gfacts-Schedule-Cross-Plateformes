@@ -2271,10 +2271,12 @@
         }
       },
       "validations": {
-        "yt": true
+        "yt": true,
+        "fb": true
       },
       "status": {
-        "yt": "publie"
+        "yt": "publie",
+        "fb": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-02T07:56:15.888Z"
