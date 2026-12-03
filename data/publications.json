@@ -2272,11 +2272,15 @@
       },
       "validations": {
         "yt": true,
-        "fb": true
+        "fb": true,
+        "tiktok": false,
+        "ig": true
       },
       "status": {
         "yt": "publie",
-        "fb": "publie"
+        "fb": "publie",
+        "tiktok": "a_planifier",
+        "ig": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-02T07:56:15.888Z"
