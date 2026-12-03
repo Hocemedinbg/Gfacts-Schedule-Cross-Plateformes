@@ -2274,13 +2274,15 @@
         "yt": true,
         "fb": true,
         "tiktok": false,
-        "ig": true
+        "ig": true,
+        "pin": true
       },
       "status": {
         "yt": "publie",
         "fb": "publie",
         "tiktok": "a_planifier",
-        "ig": "publie"
+        "ig": "publie",
+        "pin": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-02T07:56:15.888Z"
