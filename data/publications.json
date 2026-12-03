@@ -2328,8 +2328,12 @@
           "ALT Text": "Short historical video recounting the Type A midget submarines at Pearl Harbor on December 7, 1941, including the USS Ward's early morning shot, Ensign Kazuo Sakamaki and HA-19, and the recovery of the midget submarine wrecks."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-03T12:34:22.503Z"
     }
