@@ -41,8 +41,12 @@
           "ALT Text": "Short historical video recounting World War II's Project X-Ray bat bomb, including dentist Lytle Adams, Carlsbad Caverns bats, the 1943 New Mexico airfield fire, and why the program ended."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-04T06:20:28.699Z"
     }
