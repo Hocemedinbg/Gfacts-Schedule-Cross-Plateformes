@@ -45,13 +45,15 @@
         "yt": true,
         "pin": true,
         "tiktok": true,
-        "fb": true
+        "fb": true,
+        "ig": true
       },
       "status": {
         "yt": "publie",
         "pin": "publie",
         "tiktok": "publie",
-        "fb": "publie"
+        "fb": "publie",
+        "ig": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-04T06:20:28.699Z"
