@@ -191,8 +191,12 @@
           "ALT Text": "Short video fact-checking the viral 1985 Afghanistan \"stone soldiers\" UFO story and comparing it with real declassified files from Project Blue Book, the Robertson Panel, and Cold War U-2 and A-12 spy flights."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-08T15:23:27.853Z"
     }
