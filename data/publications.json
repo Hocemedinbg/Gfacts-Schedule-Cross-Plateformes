@@ -243,8 +243,12 @@
           "ALT Text": "Short historical video summarizing Operation Greif in December 1944, featuring German commandos in American uniforms, checkpoint trivia tests, General Eisenhower's brief confinement to quarters, and Otto Skorzeny."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-10T14:37:01.102Z"
     }
