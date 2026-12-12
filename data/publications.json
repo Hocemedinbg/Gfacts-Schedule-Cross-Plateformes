@@ -339,8 +339,12 @@
           "ALT Text": "Short historical video recounting Operation Greif during the December 1944 Battle of the Bulge, featuring Otto Skorzeny, Panzer Brigade 150, American checkpoint trivia quizzes, General Eisenhower's security lockdown, and the 1947 Dachau trial."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-12T13:12:20.641Z"
     }
