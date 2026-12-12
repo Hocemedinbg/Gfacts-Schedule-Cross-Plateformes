@@ -341,11 +341,13 @@
       },
       "validations": {
         "yt": true,
-        "fb": true
+        "fb": true,
+        "tiktok": true
       },
       "status": {
         "yt": "publie",
-        "fb": "publie"
+        "fb": "publie",
+        "tiktok": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-12T13:12:20.641Z"
