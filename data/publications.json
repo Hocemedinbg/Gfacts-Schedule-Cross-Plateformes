@@ -397,8 +397,12 @@
           "ALT Text": "Short historical video explaining the World War II origins of the giant Norwegian spruce gifted by Oslo to London's Trafalgar Square every December since 1947, lit with vertical white lights into the new year."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-14T06:24:25.000Z"
     }
