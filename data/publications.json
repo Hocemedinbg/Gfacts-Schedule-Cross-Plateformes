@@ -501,8 +501,12 @@
           "ALT Text": "Short historical tribute video recounting the December 16, 1944 start of the Battle of the Bulge, the defiant response under pressure, more than nineteen thousand American casualties over six weeks, and quiet winter memorials."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-15T06:28:10.635Z"
     }
