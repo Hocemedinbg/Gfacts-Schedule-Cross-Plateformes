@@ -400,12 +400,14 @@
       "validations": {
         "yt": true,
         "pin": true,
-        "tiktok": true
+        "tiktok": true,
+        "ig": true
       },
       "status": {
         "yt": "publie",
         "pin": "publie",
-        "tiktok": "publie"
+        "tiktok": "publie",
+        "ig": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-14T06:24:25.000Z"
