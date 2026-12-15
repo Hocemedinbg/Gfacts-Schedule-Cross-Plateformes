@@ -401,13 +401,15 @@
         "yt": true,
         "pin": true,
         "tiktok": true,
-        "ig": true
+        "ig": true,
+        "fb": true
       },
       "status": {
         "yt": "publie",
         "pin": "publie",
         "tiktok": "publie",
-        "ig": "publie"
+        "ig": "publie",
+        "fb": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-14T06:24:25.000Z"
