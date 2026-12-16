@@ -555,7 +555,7 @@
            yt: { label: 'YouTube', fields: ['Script Start', 'Title', 'Description', 'Tags', 'Pinned Comment'] },
            tiktok: { label: 'TikTok', fields: ['Script Start', 'Title/Caption', 'Hook', 'Hashtags'] },
            ig: { label: 'Instagram', fields: ['Script Start', 'Caption', 'Hashtags', 'Call To Action', 'ALT Text'] },
-           fb: { label: 'Facebook', fields: ['Script Start', 'Post copy', 'Hashtags', 'Engagement Question', 'ALT Text'] },
+           fb: { label: 'Facebook', fields: ['Script Start', 'Description', 'Hashtags', 'Engagement Question', 'ALT Text'] },
            pin: { label: 'Pinterest', fields: ['Script Start', 'Pin Title', 'Pin Description', 'Hashtags', 'ALT Text'] }
        };
 
@@ -816,7 +816,7 @@
            'hashtag strategy': 'Hashtags', 'hashtags strategy': 'Hashtags',
            'caption': 'Caption',
            'call to action': 'Call To Action', 'cta': 'Call To Action',
-           'post copy': 'Post copy', 'post': 'Post copy',
+           'Description': 'Description', 'post': 'Description',
            'engagement question': 'Engagement Question',
            'pin title': 'Pin Title', 'pin description': 'Pin Description',
            'alt text': 'ALT Text', 'alt': 'ALT Text', 'alt-text': 'ALT Text'
@@ -1005,7 +1005,7 @@ For each platform, provide copy in its own clearly labeled section. Include:
 - ALT Text (concise visual description for accessibility, 1-2 sentences)
 
 **Facebook:**
-- Post copy (conversational tone, benefit-focused)
+- Description (conversational tone, benefit-focused)
 - Hashtag strategy (5-8 relevant hashtags)
 - Engagement question or hook
 - ALT Text (concise visual description for accessibility, 1-2 sentences)
@@ -1154,7 +1154,7 @@ content
                'pin title': 'Pin Title',
                'pin description': 'Pin Description',
                'caption': 'Caption',
-               'post copy': 'Post copy', 'post': 'Post copy',
+               'Description': 'Description', 'post': 'Description',
                'alt text': 'ALT Text', 'alt': 'ALT Text', 'alt-text': 'ALT Text',
                'playlist': '__PLAYLIST__', 'playlist name': '__PLAYLIST__', 'playlist allocation': '__PLAYLIST__'
            };
@@ -2797,7 +2797,7 @@ When you receive a PDF, extract the core ideas, reorganize them for pacing and d
            if (!proj) return;
            seoCopyStore = {};
            // hauteurs de textarea selon le type de champ
-           const fieldRows = (f) => ['Description', 'Caption', 'Post copy', 'Pin Description'].includes(f) ? 6 : 3;
+           const fieldRows = (f) => ['Description', 'Caption', 'Description', 'Pin Description'].includes(f) ? 6 : 3;
            let html = `
            <div class="space-y-5">
                <div>
