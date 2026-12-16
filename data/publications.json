@@ -559,8 +559,12 @@
           "ALT Text": "Short historical video explaining how 15 rival factories produced the standardized 1917 Liberty Standard B truck with interchangeable parts for World War I depot repairs and supply lines."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-16T16:59:54.334Z"
     }
