@@ -611,8 +611,12 @@
           "ALT Text": "Short historical video recounting the December 1914 World War I Christmas truce in No Man's Land, including Christmas Eve carols, soldiers meeting in the snow, shared burials, and orders ending the pause within seventy-two hours."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-17T17:34:19.482Z"
     }
