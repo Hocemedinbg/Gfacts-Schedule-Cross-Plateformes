@@ -455,8 +455,12 @@
           "ALT Text": "Short historical video recounting how the 1917 Liberty Standard B truck introduced standardized, interchangeable parts to U.S. Army logistics during World War I and influenced later supply chain design."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-14T06:51:10.829Z"
     },
