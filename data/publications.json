@@ -613,11 +613,13 @@
       },
       "validations": {
         "yt": true,
-        "pin": true
+        "pin": true,
+        "tiktok": true
       },
       "status": {
         "yt": "publie",
-        "pin": "publie"
+        "pin": "publie",
+        "tiktok": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-17T17:34:19.482Z"
