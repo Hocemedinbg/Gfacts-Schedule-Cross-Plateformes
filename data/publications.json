@@ -675,8 +675,12 @@
           "ALT Text": "Short historical video examining the December 1914 World War I Christmas Truce, from candle-lit trenches and joint burials at Ploegsteert to the orders that ended fraternization."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-19T16:56:52.027Z"
     }
