@@ -729,8 +729,12 @@
           "ALT Text": "Short historical video outlining the five decisions that ended the Soviet Union in December 1991, featuring Viskuli, Alma-Ata, Gorbachev's resignation, and the Kremlin flag ceremony."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-21T18:33:29.747Z"
     }
