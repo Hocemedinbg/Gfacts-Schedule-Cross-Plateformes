@@ -732,12 +732,14 @@
       "validations": {
         "yt": true,
         "pin": true,
-        "fb": true
+        "fb": true,
+        "tiktok": true
       },
       "status": {
         "yt": "publie",
         "pin": "publie",
-        "fb": "publie"
+        "fb": "publie",
+        "tiktok": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-21T18:33:29.747Z"
