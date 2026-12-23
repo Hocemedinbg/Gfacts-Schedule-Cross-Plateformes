@@ -787,8 +787,12 @@
           "ALT Text": "Short historical video previewing the final moments of American Civil War generals John Sedgwick, Stonewall Jackson, and A.P. Hill ahead of a ten-part file."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-23T13:50:58.728Z"
     }
