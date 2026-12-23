@@ -843,8 +843,12 @@
           "ALT Text": "Short historical video recounting ten unexpected deaths of military generals chronologically from 1813 to 1950, spanning demolitions, friendly fire, jammed aircraft doors, and traffic collisions."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-23T17:15:35.330Z"
     }
