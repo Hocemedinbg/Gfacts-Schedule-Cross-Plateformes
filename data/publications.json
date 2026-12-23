@@ -789,11 +789,13 @@
       },
       "validations": {
         "yt": true,
-        "pin": true
+        "pin": true,
+        "fb": true
       },
       "status": {
         "yt": "publie",
-        "pin": "publie"
+        "pin": "publie",
+        "fb": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-23T13:50:58.728Z"
