@@ -895,8 +895,12 @@
           "ALT Text": "Short historical video recounting CIA MKUltra Subproject 68 in Montreal, including covert funding, surviving 1973 invoices, and the 1988 and 1992 settlements."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-24T12:27:04.254Z"
     }
