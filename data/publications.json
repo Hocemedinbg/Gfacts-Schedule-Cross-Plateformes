@@ -947,8 +947,12 @@
           "ALT Text": "Short historical documentary video recounting CIA MKUltra Subproject 68 in Montreal, including front funding, the 1973 records purge, seven surviving invoice boxes, and 1988–1992 settlements."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-25T17:54:31.118Z"
     }
