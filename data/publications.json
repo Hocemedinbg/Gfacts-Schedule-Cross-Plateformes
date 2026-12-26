@@ -999,8 +999,12 @@
           "ALT Text": "Short historical video highlighting CIA code name LIHUFF in the JFK files, Mexico City station renewals, and 1963 archival records."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-26T12:21:28.148Z"
     }
