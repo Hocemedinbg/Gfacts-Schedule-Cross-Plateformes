@@ -1056,10 +1056,14 @@
         }
       },
       "validations": {
-        "yt": true
+        "yt": true,
+        "pin": false,
+        "tiktok": true
       },
       "status": {
-        "yt": "publie"
+        "yt": "publie",
+        "pin": "a_planifier",
+        "tiktok": "publie"
       },
       "assets": {},
       "createdAt": "2026-12-27T17:23:42.723Z"
