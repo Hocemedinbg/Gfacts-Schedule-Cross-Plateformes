@@ -1111,8 +1111,12 @@
           "ALT Text": "Short year-end historical video recapping top archive files and introducing January's weekly Cold War Files series."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-27T19:05:52.976Z"
     }
