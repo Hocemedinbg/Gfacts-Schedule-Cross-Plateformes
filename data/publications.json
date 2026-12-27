@@ -1055,8 +1055,12 @@
           "ALT Text": "Short historical video examining CIA code name LICOAX in the JFK files, campus front networks, and surviving renewal records."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-27T17:23:42.723Z"
     }
