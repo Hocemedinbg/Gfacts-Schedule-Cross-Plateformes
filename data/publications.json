@@ -1057,13 +1057,13 @@
       },
       "validations": {
         "yt": true,
-        "pin": false,
+        "pin": true,
         "tiktok": true,
         "fb": true
       },
       "status": {
         "yt": "publie",
-        "pin": "a_planifier",
+        "pin": "publie",
         "tiktok": "publie",
         "fb": "publie"
       },
