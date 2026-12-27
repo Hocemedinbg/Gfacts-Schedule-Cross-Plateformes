@@ -1163,8 +1163,12 @@
           "ALT Text": "Short historical video recounting Operation Bodenplatte on January 1, 1945, including unwarned anti-aircraft fire and irreplaceable Luftwaffe pilot losses."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-27T19:41:57.053Z"
     }
