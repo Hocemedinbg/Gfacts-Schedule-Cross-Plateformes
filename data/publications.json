@@ -1219,8 +1219,12 @@
           "ALT Text": "Short historical video highlighting CIA cryptonym LIHUFF, twenty years of Mexico City renewals, and Monday's Cold War Files launch."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-28T13:35:12.169Z"
     }
