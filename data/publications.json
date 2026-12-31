@@ -1275,8 +1275,12 @@
           "ALT Text": "Short historical documentary video examining CIA cryptonym LIHUFF, twenty-year renewal memos, Mexico City networks, and 2026 archival reconstructions."
         }
       },
-      "validations": {},
-      "status": {},
+      "validations": {
+        "yt": true
+      },
+      "status": {
+        "yt": "publie"
+      },
       "assets": {},
       "createdAt": "2026-12-29T16:01:39.520Z"
     }
